@@ -146,7 +146,7 @@
       color: #98a0bd;
     }
 
-    .card .tag {
+    .tag {
       display: inline-block;
       font-size: 0.68rem;
       padding: 0.12rem 0.45rem;
@@ -156,9 +156,36 @@
       margin-top: 0.4rem;
     }
 
-    .card .tag.warn {
+    .tag.warn {
       background: rgba(255, 170, 60, 0.18);
       color: #ffd28a;
+    }
+
+    /* Legenda das etiquetas de licença */
+    .legend {
+      margin: 1.5rem 0 0.5rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      background: rgba(20, 24, 42, 0.6);
+      font-size: 0.82rem;
+      color: #98a0bd;
+    }
+
+    .legend h2 {
+      font-size: 0.95rem;
+      color: #ffffff;
+      margin-bottom: 0.55rem;
+    }
+
+    .legend ul {
+      list-style: none;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .legend li .tag {
+      margin: 0 0.4rem 0 0;
     }
 
     footer {
@@ -196,6 +223,18 @@
       </p>
     </header>
 
+    <!-- Legenda das etiquetas de licença -->
+    <section class="legend animate__animated animate__fadeInUp" aria-labelledby="legend-title">
+      <h2 id="legend-title">O que cada etiqueta quer dizer</h2>
+      <ul>
+        <li><span class="tag">MIT</span>Use de graça, copie, altere e venda o site. Só mantenha o nome do autor.</li>
+        <li><span class="tag">Apache 2.0</span>As mesmas liberdades do MIT; se você mudar o código, diga o que mudou.</li>
+        <li><span class="tag">Zlib</span>Livre como o MIT, mas sem poder apagar o aviso de origem.</li>
+        <li><span class="tag">Open source</span><span class="tag">Gratuito</span>Código aberto e sem cobrança; confira no site se pede crédito.</li>
+        <li><span class="tag warn">⚠️ Commons Clause</span>Pode usar no seu site, mas não pode revender o componente.</li>
+      </ul>
+    </section>
+
     <!-- 1. Bibliotecas de Componentes React -->
     <section class="category">
       <h2>⚛️ Bibliotecas de Componentes React (Core &amp; Design Systems)</h2>
@@ -209,52 +248,52 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://ui.shadcn.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">shadcn/ui</div>
-          <div class="note">Componentes acessíveis que você copia para o projeto. MIT.</div>
+          <div class="note">Componentes acessíveis que você copia para o projeto. Uso livre, até comercial — só mantenha o crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://mantine.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">Mantine</div>
-          <div class="note">Kit completo com componentes, hooks e CSS Modules. MIT.</div>
+          <div class="note">Kit completo com componentes, hooks e CSS Modules. Sem custo, inclusive em site de cliente.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://chakra-ui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Chakra UI</div>
-          <div class="note">Componentes componíveis com style props. MIT.</div>
+          <div class="note">Componentes componíveis com style props. Pode copiar, alterar e vender o site, mantendo o crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://mui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">MUI (Material UI)</div>
-          <div class="note">Implementação robusta do Material Design. Core MIT.</div>
+          <div class="note">Implementação robusta do Material Design. O núcleo é livre para uso comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://ant.design/" target="_blank" rel="noopener noreferrer">
           <div class="name">Ant Design</div>
-          <div class="note">Biblioteca corporativa para dashboards e formulários complexos. MIT.</div>
+          <div class="note">Biblioteca corporativa para dashboards e formulários complexos. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.3s" href="https://base-ui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Base UI</div>
-          <div class="note">Componentes headless focados em acessibilidade.</div>
+          <div class="note">Componentes headless focados em acessibilidade. Código aberto: use e altere sem pagar.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.35s" href="https://ui.watermelon.sh/" target="_blank" rel="noopener noreferrer">
           <div class="name">Watermelon UI</div>
-          <div class="note">Registry com 600+ exemplos de componentes, blocos e dashboards. MIT.</div>
+          <div class="note">Registry com 600+ exemplos de componentes, blocos e dashboards. Uso livre, com crédito ao autor.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.4s" href="https://hulianui.haloritual.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">HulianUI</div>
-          <div class="note">390+ componentes baseados em Tailwind v4 e Base UI. MIT.</div>
+          <div class="note">390+ componentes baseados em Tailwind v4 e Base UI. Livre, inclusive em projeto pago.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.45s" href="https://github.com/LEMA-UFPB/lema-ds" target="_blank" rel="noopener noreferrer">
           <div class="name">LEMA-DS</div>
-          <div class="note">Design System brasileiro com 377 itens. Gratuito.</div>
+          <div class="note">Design System brasileiro com 377 itens. Sem custo para usar.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.5s" href="https://semi.design/" target="_blank" rel="noopener noreferrer">
           <div class="name">Semi Design</div>
-          <div class="note">Design system da ByteDance para React e Vue. Open source.</div>
+          <div class="note">Design system da ByteDance para React e Vue. Código aberto, sem cobrança.</div>
           <span class="tag">Open source</span>
         </a>
       </div>
@@ -274,52 +313,52 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://reactbits.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">React Bits</div>
-          <div class="note">Maior acervo de componentes animados. MIT + Commons Clause.</div>
+          <div class="note">Maior acervo de componentes animados. Pode usar no seu site, mas não revender as peças.</div>
           <span class="tag warn">⚠️ Não revender componente</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://magicui.design/" target="_blank" rel="noopener noreferrer">
           <div class="name">Magic UI</div>
-          <div class="note">Animações e efeitos visuais (Bento Grid, marquee, meteoro). MIT.</div>
+          <div class="note">Animações e efeitos visuais (Bento Grid, marquee, meteoro). Uso livre, com crédito ao autor.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://www.cult-ui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Cult UI</div>
-          <div class="note">150+ peças de interface sobre shadcn. MIT.</div>
+          <div class="note">150+ peças de interface sobre shadcn. Sem custo, até em site comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://originui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Origin UI</div>
-          <div class="note">400+ blocos básicos de formulário e layout. MIT.</div>
+          <div class="note">400+ blocos básicos de formulário e layout. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://kokonutui.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Kokonut UI</div>
-          <div class="note">Cartões, gráficos e painéis com movimento. MIT.</div>
+          <div class="note">Cartões, gráficos e painéis com movimento. Uso livre, só mantendo o crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.3s" href="https://ui.spectrumhq.in/" target="_blank" rel="noopener noreferrer">
           <div class="name">Spectrum UI</div>
-          <div class="note">250+ blocos e variantes. Apache 2.0. Inclui MCP gratuito.</div>
+          <div class="note">250+ blocos e variantes. Livre para uso comercial; se alterar, diga o que mudou. Inclui MCP sem custo.</div>
           <span class="tag">Apache 2.0</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.35s" href="https://shadcnuikit.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Shadcn UI Kit</div>
-          <div class="note">527 componentes gratuitos em 49 categorias. Open source.</div>
+          <div class="note">527 componentes em 49 categorias. Código aberto, sem cobrança.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.4s" href="https://opentailwind.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">OpenTailwind</div>
-          <div class="note">1.761+ blocos de UI e 1.920+ templates de landing page. MIT (uso pessoal/interno).</div>
+          <div class="note">1.761+ blocos de UI e 1.920+ templates de landing page. Liberado para uso pessoal; em site de cliente, confirme no site.</div>
           <span class="tag warn">⚠️ Conferir uso comercial</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.45s" href="https://ui.vivekkumarsingh.in/" target="_blank" rel="noopener noreferrer">
           <div class="name">VivekUI</div>
-          <div class="note">109 componentes e 10 gráficos SVG, sem dependências de runtime. MIT.</div>
+          <div class="note">109 componentes e 10 gráficos SVG, sem dependências de runtime. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.5s" href="https://ui.minidev.pro/" target="_blank" rel="noopener noreferrer">
           <div class="name">MiniDev UI</div>
-          <div class="note">500+ componentes para telas de produto com React 19 e Tailwind v4. MIT.</div>
+          <div class="note">500+ componentes para telas de produto com React 19 e Tailwind v4. Uso livre, com crédito.</div>
           <span class="tag">MIT</span>
         </a>
       </div>
@@ -338,52 +377,52 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://gsap.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">GSAP</div>
-          <div class="note">Padrão da indústria. 100% gratuito, incluindo todos os plugins.</div>
+          <div class="note">Padrão da indústria. Todos os plugins liberados, sem cobrança.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://motion.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">Motion (Framer Motion)</div>
-          <div class="note">Biblioteca de animação mais popular para React. MIT.</div>
+          <div class="note">Biblioteca de animação mais popular para React. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://animejs.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Anime.js</div>
-          <div class="note">Anima qualquer coisa com uma linha. Versão 4 mais rápida. MIT.</div>
+          <div class="note">Anima qualquer coisa com uma linha. Versão 4 mais rápida. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://lenis.darkroom.engineering/" target="_blank" rel="noopener noreferrer">
           <div class="name">Lenis</div>
-          <div class="note">Scroll suave. Gratuito e open source. Cuidado com acessibilidade.</div>
+          <div class="note">Scroll suave. Código aberto, sem custo. Cuidado com acessibilidade.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://auto-animate.formkit.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">AutoAnimate</div>
-          <div class="note">Uma linha para animar listas automaticamente. MIT.</div>
+          <div class="note">Uma linha para animar listas automaticamente. Uso livre, com crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.3s" href="https://www.theatrejs.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Theatre.js</div>
-          <div class="note">Editor de animação com linha do tempo no navegador. Apache-2.0.</div>
+          <div class="note">Editor de animação com linha do tempo no navegador. Livre; se alterar, avise o que mudou.</div>
           <span class="tag">Apache-2.0</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.35s" href="https://lottiefiles.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Lottie</div>
-          <div class="note">Toca animações do After Effects com arquivos leves. MIT.</div>
+          <div class="note">Toca animações do After Effects com arquivos leves. Uso livre, com crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.4s" href="https://rive.app/" target="_blank" rel="noopener noreferrer">
           <div class="name">Rive</div>
-          <div class="note">Animações interativas que reagem ao mouse e clique. Runtime MIT.</div>
+          <div class="note">Animações interativas que reagem ao mouse e clique. O motor de execução é livre para uso comercial.</div>
           <span class="tag">MIT (runtime)</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.45s" href="https://www.originkit.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">Originkit</div>
-          <div class="note">250+ componentes animados para sites modernos. Gratuito.</div>
+          <div class="note">250+ componentes animados para sites modernos. Sem custo para usar.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.5s" href="https://3d-kit.netlify.app/" target="_blank" rel="noopener noreferrer">
           <div class="name">easy-3dkit</div>
-          <div class="note">50+ efeitos interativos em 3D para React. Gratuito.</div>
+          <div class="note">50+ efeitos interativos em 3D para React. Sem custo, inclusive em projeto de cliente.</div>
           <span class="tag">Gratuito</span>
         </a>
       </div>
@@ -403,52 +442,52 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://www.vantajs.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">Vanta.js</div>
-          <div class="note">Fundos animados prontos com poucas linhas. MIT. (Em uso nesta página.)</div>
+          <div class="note">Fundos animados prontos com poucas linhas. Uso livre e comercial. (Em uso nesta página.)</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://particles.js.org/" target="_blank" rel="noopener noreferrer">
           <div class="name">tsParticles</div>
-          <div class="note">Partículas, confete, neve e conexões de pontos. MIT. (Em uso nesta página.)</div>
+          <div class="note">Partículas, confete, neve e conexões de pontos. Uso livre, com crédito. (Em uso nesta página.)</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://shaders.paper.design/" target="_blank" rel="noopener noreferrer">
           <div class="name">Paper Shaders</div>
-          <div class="note">~30 fundos feitos com shader. Apache-2.0.</div>
+          <div class="note">~30 fundos feitos com shader. Livre, até em projeto pago.</div>
           <span class="tag">Apache-2.0</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://threejs.org/" target="_blank" rel="noopener noreferrer">
           <div class="name">three.js</div>
-          <div class="note">Motor 3D por trás de quase tudo. MIT.</div>
+          <div class="note">Motor 3D por trás de quase tudo. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://r3f.docs.pmnd.rs/" target="_blank" rel="noopener noreferrer">
           <div class="name">React Three Fiber + drei</div>
-          <div class="note">three.js “do jeito React”. MIT.</div>
+          <div class="note">three.js “do jeito React”. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.3s" href="https://react-postprocessing.docs.pmnd.rs/" target="_blank" rel="noopener noreferrer">
           <div class="name">postprocessing</div>
-          <div class="note">Efeitos de filme para React Three Fiber. Zlib.</div>
+          <div class="note">Efeitos de filme para React Three Fiber. Uso livre; só não apague o aviso de origem.</div>
           <span class="tag">Zlib</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.35s" href="https://shabon.app/" target="_blank" rel="noopener noreferrer">
           <div class="name">@shabon/fx</div>
-          <div class="note">23 efeitos de fundo prontos para React. Gratuito e open source.</div>
+          <div class="note">23 efeitos de fundo prontos para React. Código aberto, sem cobrança.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.4s" href="https://www.npmjs.com/package/3d-effect-cinema" target="_blank" rel="noopener noreferrer">
           <div class="name">3d-effect-cinema</div>
-          <div class="note">Efeitos de fundo 3D cinematográficos para React/Next.js. Gratuito.</div>
+          <div class="note">Efeitos de fundo 3D cinematográficos para React/Next.js. Sem custo para usar.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.45s" href="https://spell.sh/" target="_blank" rel="noopener noreferrer">
           <div class="name">Spell UI</div>
-          <div class="note">Componentes de fundo WebGL prontos. Gratuito.</div>
+          <div class="note">Componentes de fundo WebGL prontos. Sem custo, até em site comercial.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.5s" href="https://css-doodle.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">css-doodle</div>
-          <div class="note">Padrões e mandalas complexos só com CSS. MIT.</div>
+          <div class="note">Padrões e mandalas complexos só com CSS. Uso livre, com crédito.</div>
           <span class="tag">MIT</span>
         </a>
       </div>
@@ -467,27 +506,27 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://animate.style/" target="_blank" rel="noopener noreferrer">
           <div class="name">animate.css</div>
-          <div class="note">100 animações de entrada prontas. MIT. (Em uso nesta página.)</div>
+          <div class="note">100 animações de entrada prontas. Uso livre e comercial. (Em uso nesta página.)</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://ianlunn.github.io/Hover/" target="_blank" rel="noopener noreferrer">
           <div class="name">Hover.css</div>
-          <div class="note">40 efeitos de passar o mouse com uma classe. MIT.</div>
+          <div class="note">40 efeitos de passar o mouse com uma classe. Uso livre, com crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://tobiasahlin.com/spinkit/" target="_blank" rel="noopener noreferrer">
           <div class="name">SpinKit</div>
-          <div class="note">12 rodinhas de carregamento em CSS puro. MIT.</div>
+          <div class="note">12 rodinhas de carregamento em CSS puro. Uso livre e comercial.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://michalsnik.github.io/aos/" target="_blank" rel="noopener noreferrer">
           <div class="name">AOS (Animate On Scroll)</div>
-          <div class="note">Elemento aparece quando você rola até ele. MIT.</div>
+          <div class="note">Elemento aparece quando você rola até ele. Uso livre, só mantendo o crédito.</div>
           <span class="tag">MIT</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://uiverse.io/" target="_blank" rel="noopener noreferrer">
           <div class="name">Uiverse</div>
-          <div class="note">Milhares de botões, loaders e toggles em CSS puro. Gratuito.</div>
+          <div class="note">Milhares de botões, loaders e toggles em CSS puro. Cada peça tem a regra do próprio autor — confira no card.</div>
           <span class="tag warn">⚠️ Conferir licença por componente</span>
         </a>
       </div>
@@ -499,7 +538,7 @@
       <p class="category-desc">
         <strong>O que esperar:</strong> bibliotecas de países fora do eixo EUA/Europa —
         principalmente China, Índia e Brasil. Muitas vezes trazem <em>mais componentes</em> e
-        <em>licenças igualmente permissivas</em> (MIT, open source) do que as opções “famosas”
+        <em>licenças igualmente permissivas</em> (uso livre, inclusive comercial) do que as opções “famosas”
         do Ocidente. É uma forma de diversificar o cardápio, fugir de modinhas e, em alguns
         casos, usar documentação em português. Vale olhar antes de pagar por algo que já existe
         de graça em outro lugar.
@@ -507,27 +546,27 @@
       <div class="grid">
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.05s" href="https://tdesign.tencent.com/" target="_blank" rel="noopener noreferrer">
           <div class="name">TDesign (Tencent)</div>
-          <div class="note">Design system corporativo com React, Vue e MiniProgram. Open source.</div>
+          <div class="note">Design system corporativo com React, Vue e MiniProgram. Código aberto, sem cobrança.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.1s" href="https://wot-ui.cn/" target="_blank" rel="noopener noreferrer">
           <div class="name">wot-ui</div>
-          <div class="note">Biblioteca chinesa com 80+ componentes para uni-app. Gratuita.</div>
+          <div class="note">Biblioteca chinesa com 80+ componentes para uni-app. Sem custo para usar.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.15s" href="https://tailwind-admin.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="name">Tailwindadmin</div>
-          <div class="note">Template de dashboard admin gratuito com React e Tailwind. Open source.</div>
+          <div class="note">Template de dashboard admin com React e Tailwind. Código aberto: use e altere sem pagar.</div>
           <span class="tag">Open source</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.2s" href="https://smoothui.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">SmoothUI</div>
-          <div class="note">Componentes animados compatíveis com shadcn/ui, feito por dev brasileiro. Gratuito.</div>
+          <div class="note">Componentes animados compatíveis com shadcn/ui, feito por dev brasileiro. Sem custo para usar.</div>
           <span class="tag">Gratuito</span>
         </a>
         <a class="card animate__animated animate__fadeInUp" style="animation-delay:0.25s" href="https://motiq.dev/" target="_blank" rel="noopener noreferrer">
           <div class="name">Motiq</div>
-          <div class="note">86 componentes e 8 blocos de workflow animados. Open source.</div>
+          <div class="note">86 componentes e 8 blocos de workflow animados. Código aberto, sem cobrança.</div>
           <span class="tag">Open source</span>
         </a>
       </div>
